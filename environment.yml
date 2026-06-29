@@ -1,0 +1,13 @@
+name: soil-disease
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - ruff
+  - pytest
+  - pip

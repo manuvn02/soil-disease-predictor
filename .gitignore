@@ -1,0 +1,18 @@
+# Data — never commit raw data
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# Caches
+.pytest_cache/
+.ruff_cache/
